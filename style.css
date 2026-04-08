@@ -1,0 +1,275 @@
+
+    :root {
+      --c1: #f0fceb;
+      --dark: #0e290e;
+      --c2: rgb(3, 151, 10);
+    }
+
+    body {
+      background: #f4f4f4;
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+    
+
+    /* Header */
+    .header {
+      background-color: var(--c1);
+      color: var(--dark);
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      padding: 12px 40px;
+      
+
+    }
+
+    .logo {
+      font-size: 30px;
+      font-weight: 600;  
+      color: var(--dark);
+    }
+    .logo i {
+     color: var(--dark);
+     font-size: 24px;
+  }
+
+    .nav-link {
+      color: var(--dark) !important;
+      font-weight: 600;
+      font-size: 20px;
+    }
+a:hover {
+  color: var(--c2);
+  font-size:19px ;
+  text-shadow: 0 1px 3px rgba(0,0,0,0.2);
+}
+
+
+ 
+     
+  .hero {
+  position: relative;
+  height: 60Vh;
+  background-image: url("mafqodd.png"); /* صورة الخلفية */
+  background-size: cover;
+  background-position: center;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+
+}
+
+.hero::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+background-color: rgba(255, 255, 255, 0.55);
+backdrop-filter: blur(5px);
+
+}
+
+/* المحتوى */
+.hero-content {
+  position: relative;
+  text-align: center;
+    padding: 60px 20px;
+  max-width: 600px;
+  z-index: 1;
+}
+
+.hero h1 {
+  font-size: 50px;
+  color: var(--dark);
+  font-weight: 800;
+  line-height: 1.7;
+  margin-bottom:40px;
+}
+
+.hero p {
+  font-size: 20px;
+  margin-bottom: 25px;
+  font-family: Arial, Helvetica, sans-serif;
+}
+.buttons {
+  display: flex;
+  gap: 15px;
+  justify-content: center;
+}
+
+/* Base button */
+.btn {
+  padding: 14px 28px;
+  font-size: 18px;
+  font-weight: 600;
+  border-radius: 8px;
+  cursor: pointer;
+  text-decoration: none;
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  transition: all 0.25s ease;
+}
+
+/* Action buttons (Lost / Found) */
+.action-btn {
+  background-color: transparent;
+  color: var(--dark);
+  border: 2px solid var(--c2);
+}
+
+.action-btn i {
+  color: var(--c2);
+}
+
+.action-btn:hover {
+  background-color: var(--c1);
+}
+
+
+.search-section {
+  padding: 50px 20px;
+   max-width: 1100px;
+   margin: 10px;
+}
+.search-section h2 {
+  margin: 0 0 30px;
+  color: var(--dark);
+  font-size: 28px;
+  font-weight: 700;
+  margin-bottom: 5px;
+  letter-spacing: 1px;
+
+}
+.search-box {
+  display: flex;
+  justify-content: center;
+  gap: 15px;
+  max-width: 600px;
+}
+
+.search-box input {
+  flex: 1;
+  padding: 14px;
+  font-size: 18px;
+  border-radius: 6px;
+  border: 2px solid var(--c2);
+  outline: none;
+}
+
+.search-box button {
+  padding: 14px 25px;
+  font-size: 18px;
+  font-weight: 600;
+  background-color: var(--c2);
+  color: var(--c1);
+  border-radius: 6px;
+  cursor: pointer;
+}
+
+.search-box button:hover {
+  background-color: #027a07;
+}
+.footer {
+  background-color: var(--dark);
+  color: var(--c1);
+  padding: 30px 20px 20px;
+}
+
+.footer-container {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+  gap: 30px;
+  max-width: 1100px;
+  margin: auto;
+}
+
+.footer h3, .footer h4 {
+  color: var(--c2);
+  margin-bottom: 10px;
+}
+
+
+
+.footer-bottom {
+  text-align: center;
+  margin-top: 10px;
+  font-size: 14px;
+  opacity: 0.8;
+}
+
+/* form style */
+.form-wrapper {
+  display: flex;
+  justify-content: center;
+  padding: 80px 20px;
+  padding-top: 80px;
+  padding-bottom: 80px;
+
+
+}
+
+.item-form {
+  background-color: #fff;
+  padding: 35px;
+  border-radius: 12px;
+  width: 100%;
+  max-width: 420px;
+  box-shadow: 0 10px 25px rgba(89, 109, 72, 0.7);
+}
+
+.item-form h2 {
+  margin-bottom: 20px;
+  color: var(--dark);
+  text-align: center;
+}
+
+.form-group {
+  display: flex;
+  flex-direction: column;
+  margin-bottom: 18px;
+}
+
+.form-group label {
+  margin-bottom: 6px;
+  font-weight: 600;
+  color: var(--dark);
+}
+
+.form-group input,
+.form-group select,
+.form-group textarea {
+  padding: 12px;
+  font-size: 16px;
+  border-radius: 6px;
+  border: 2px solid #ddd;
+  outline: none;
+}
+
+.form-group input:focus,
+.form-group select:focus,
+.form-group textarea:focus {
+  border-color: var(--c2);
+}
+
+textarea {
+  resize: vertical;
+  min-height: 90px;
+}
+
+.submit-btn {
+  margin-top: 15px;
+  padding: 14px;
+  font-size: 18px;
+  background-color: var(--c2);
+  color: white;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+}
+
+.submit-btn:hover {
+  background-color: #027a07;
+}

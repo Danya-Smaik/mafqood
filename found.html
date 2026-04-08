@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>FoundMafqood</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="form-wrapper">
+  <form class="item-form">
+    <h2>Report Found Item</h2>
+
+    <div class="form-group">
+      <label>Item name</label>
+      <input type="text" name="item_name" placeholder="e.g. iPhone 11" required>
+    </div>
+
+    <div class="form-group">
+      <label>Category</label>
+      <select name="category" required>
+        <option value="">Select category</option>
+        <option>Phone</option>
+        <option>Wallet</option>
+        <option>Keys</option>
+        <option>Documents</option>
+        <option>Electronics</option>
+        <option>Other</option>
+      </select>
+    </div>
+
+    <div class="form-group">
+      <label>Description</label>
+      <textarea name="description" placeholder="Describe the item"></textarea>
+    </div>
+
+    <div class="form-group">
+      <label>Found location</label>
+      <input type="text" name="location" placeholder="Where did you find it?" required>
+    </div>
+
+    <div class="form-group">
+      <label>Found date</label>
+      <input type="date" name="found_date" required>
+    </div>
+
+    <div class="form-group">
+      <label>Photo</label>
+      <input type="file" name="image">
+    </div>
+
+    <div class="form-group">
+      <label>Contact info</label>
+      <input type="text" name="contact" placeholder="Phone number" required>
+    </div>
+
+    <button type="submit" class="submit-btn">Submit</button>
+  </form>
+</div>
+
+</body>
+</html>
